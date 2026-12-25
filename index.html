@@ -1202,7 +1202,7 @@
         <button class="segBtn" id="packBtnDl" style="display:none">下载</button>
         <button class="segBtn" id="packBtnDel" style="display:none">删除</button></div>
       <div class="setRow"><span class="setLab"></span>
-        <span style="color:#9fc0e8;font-weight:700">一期 4K 路面/建筑贴图 + 真实引擎喇叭环境音，下载流量约560MB、解压后素材约418MB，建议 WiFi 下载；下好自动应用并保存在本机，下次打开直接加载，不下也能玩</span></div>
+        <span style="color:#9fc0e8;font-weight:700">一期精简版：高清路面/建筑贴图 + 真实引擎喇叭环境音，下载流量约18MB、素材包约14MB，建议 WiFi 下载；下好自动应用并保存在本机，下次打开直接加载，不下也能玩</span></div>
       <div class="setRow"><span class="setLab">震屏效果</span>
         <button class="toggleBtn" data-toggle="shake">开</button>
         <span class="setLab" style="width:auto;margin-left:10px">音效</span>
@@ -1343,7 +1343,10 @@
 <script>
 /* ===== 高清素材包一期:游戏内下载/拼包/校验/解压/存储,壳不动 =====
    来源优先级:IndexedDB 已存 > APK 壳 pack/ 供文件(旧版兼容) > 未下载弹窗。
-   分片:37 片 base64 文本(.000.b64-.036.b64,GitHub 连接器只能推文本),
+   分片:精简版一期 5 片 base64 文本(.000.b64-.004.b64,GitHub 连接器只能推文本;
+   418MB 原包分片超连接器体积上限无法上架,精简版贴图为 2048 WebP,游戏应用时
+   本来就压到 2048,画质不变;zip 内 textures/*.jpg 实为 WebP 编码,loadImageBlob
+   用 Image+Blob URL 按内容嗅探解码,不看扩展名/类型,audio/pack.json 不变),
    逐片 fetch 文本→分段 atob 解码→校验解码 size→Blob 拼包→整包 MD5
    校验→纯 JS 解析 zip 中央目录,只提取 pack.json/textures//audio/
    (sky/cars 保留在包内暂不提取)→存 IndexedDB→复用 __PACK 应用层
@@ -1387,15 +1390,15 @@
  var AUD_CAND={engine:['engine_loop.mp3','engine.mp3','engine_loop.ogg','engine.ogg'],
   horn:['horn.mp3','horn.ogg'],
   ambient:['ambient_loop.mp3','ambient.mp3','ambient_loop.ogg','ambient.ogg']};
- /* 分片配置:前36片解码后各11500000字节,末片4172051字节;
-    整包418172051字节,MD5 以拼包后整包校验为准(单片靠解码size校验) */
+ /* 分片配置(精简版一期):前4片解码后各3000000字节,末片1710184字节;
+    整包13710184字节,MD5 以拼包后整包校验为准(单片靠解码size校验) */
  function pad3(n){return (n<10?'00':n<100?'0':'')+n;}
  var PART_BASE='https://raw.githubusercontent.com/luoababa/'+
-  'rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.';
- var CFG={version:'1',zipSize:418172051,
-  zipMd5:'b0b44b34d831f3ced966aac2906c3689',parts:[],textTotal:0};
- for(var pi=0;pi<37;pi++){
-  var decSize=pi<36?11500000:4172051;
+  'rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-lite.zip.';
+ var CFG={version:'1',zipSize:13710184,
+  zipMd5:'757a114e903b0c9007fab6c600b73cdd',parts:[],textTotal:0};
+ for(var pi=0;pi<5;pi++){
+  var decSize=pi<4?3000000:1710184;
   var part={url:PART_BASE+pad3(pi)+'.b64',size:decSize,
    textSize:Math.ceil(decSize/3)*4};
   CFG.parts.push(part);CFG.textTotal+=part.textSize;}
@@ -1761,10 +1764,10 @@
    .toFixed(1)+'%';
   e.prog.textContent=text;}
  function promptDesc(){
-  return '高清素材包一期：4K 路面/建筑贴图 + 真实引擎、喇叭、'+
+  return '高清素材包一期（精简版）：高清路面/建筑贴图 + 真实引擎、喇叭、'+
    '城市环境音效。下载流量约 '+Math.round(CFG.textTotal/1000000)+
-   'MB，解压后素材约 '+Math.round(CFG.zipSize/1000000)+
-   'MB。强烈建议连 WiFi 下载，下载后自动应用，下次打开不用再下。'+
+   'MB，素材包约 '+Math.round(CFG.zipSize/1000000)+
+   'MB。建议连 WiFi 下载，下载后自动应用，下次打开不用再下。'+
    '不下载也能玩，继续用内置程序化素材。';}
  function showPrompt(){
   if(DL.busy)return;
