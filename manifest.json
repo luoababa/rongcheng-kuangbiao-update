@@ -1,8 +1,165 @@
 {
-  "versionCode": 68,
-  "versionName": "6.0.8",
-  "indexUrl": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/index.html",
-  "indexMd5": "504ddfd4d7e52d9b5bf79207c8bc1aa6",
-  "size": 4496426,
-  "notes": "v6.0.8：今日批次——道路桥梁与房屋/树木/河道穿模清理、断头路处理、载具贴图二期、骑行扶把、通缉概率下调；大建筑压路与树木压路入河审计清零。"
+ "versionCode": 69,
+ "versionName": "6.0.9",
+ "indexUrl": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/index.html",
+ "indexMd5": "f1d6e29c80c55880bd974debc8b3d89d",
+ "size": 4557336,
+ "notes": "v6.0.9：游戏内素材包下载——打开游戏弹窗下载高清素材包（分片拼包校验解压存本机），不用装新APK；素材包未上架时不弹窗。",
+ "assetPack": {
+  "version": 1,
+  "encoding": "base64-chunks",
+  "md5": "b0b44b34d831f3ced966aac2906c3689",
+  "size": 418172051,
+  "chunks": [
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.000.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.001.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.002.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.003.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.004.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.005.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.006.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.007.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.008.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.009.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.010.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.011.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.012.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.013.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.014.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.015.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.016.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.017.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.018.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.019.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.020.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.021.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.022.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.023.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.024.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.025.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.026.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.027.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.028.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.029.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.030.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.031.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.032.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.033.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.034.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.035.b64",
+    "decodedSize": 11500000
+   },
+   {
+    "url": "https://raw.githubusercontent.com/luoababa/rongcheng-kuangbiao-update/main/assets-v1/asset-pack-v1-runtime.zip.036.b64",
+    "decodedSize": 4172051
+   }
+  ],
+  "notes": "素材包一期：4K贴图/天空/引擎喇叭环境音，全部CC0/公有领域，游戏内JS分片下载拼包。"
+ }
 }
